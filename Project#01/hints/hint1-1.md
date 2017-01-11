@@ -1,4 +1,3 @@
-## Hint 1-1: Opening and closing the file stream
 To open a file named "geom.dat", you need a file stream object:
 
 ```c++
@@ -10,12 +9,12 @@ To open a file named "geom.dat", you need a file stream object:
 
 int main()
 {  
-    ifstream input("geom.dat");
+  ifstream input("geom.dat");
 
-    ...
+  ...
 
-    input.close();
+  input.close();
 
-    return 0;
+  return 0;
 }
 ```
